@@ -1,4 +1,4 @@
-![Samuel Lopes](https://capsule-render.vercel.app/api?type=waving&color=0:04140a,50:0a2e16,100:14532d&height=200&section=header&text=Samuel%20Lopes&fontSize=48&fontColor=14fe17&desc=%E2%98%A2%20PIP-BOY%203000%20%2F%2F%20TI%20E%20DADOS%20%7C%20IT%20AND%20DATA&descAlignY=68&descSize=15)
+![Samuel Lopes](banner-samuel-fallout.png)
 
 <div align="center">
 
