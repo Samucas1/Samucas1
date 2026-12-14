@@ -1,11 +1,11 @@
-![Samuel Lopes](https://capsule-render.vercel.app/api?type=waving&color=0:04140a,50:0a2e16,100:14532d&height=200&section=header&text=Samuel%20Lopes&fontSize=48&fontColor=14fe17&desc=%E2%98%A2%20PIP-BOY%203000%20%2F%2F%20TI%20%26%20DADOS%20%7C%20IT%20%26%20DATA&descAlignY=68&descSize=15)
+![Samuel Lopes](https://capsule-render.vercel.app/api?type=waving&color=0:04140a,50:0a2e16,100:14532d&height=200&section=header&text=Samuel%20Lopes&fontSize=48&fontColor=14fe17&desc=%E2%98%A2%20PIP-BOY%203000%20%2F%2F%20TI%20E%20DADOS%20%7C%20IT%20AND%20DATA&descAlignY=68&descSize=15)
 
 <div align="center">
 
 ![Level](https://img.shields.io/badge/LEVEL-J%C3%9ANIOR%20%2F%20ENTRY--LEVEL-14fe17?style=for-the-badge)
 ![XP](https://img.shields.io/badge/XP-EM%20EVOLU%C3%87%C3%83O%20%2F%20LEVELING%20UP-0a2e16?style=for-the-badge&logoColor=14fe17)
 
-![XP progress](https://progress-bar.dev/35/?width=420&color=14fe17&title=XP%20TI%20%26%20Dados)
+![XP progress](https://img.shields.io/badge/XP%20TI%20E%20DADOS-35%25-14fe17?style=for-the-badge)
 
 </div>
 
