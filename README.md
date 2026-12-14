@@ -1,4 +1,4 @@
-![Samuel Lopes](banner-samuel-fallout.png)
+![Samuel Lopes](banner-samuel-terminal.png)
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=26&pause=900&color=14FE17&center=true&vCenter=true&width=720&lines=Suporte+de+TI+%7C+Service+Desk;An%C3%A1lise+de+Dados+%7C+BI;SQL+%C2%B7+Power+BI+%C2%B7+Python;IT+Support+%7C+Data+Analysis" alt="Typing animation" />
 </div>
